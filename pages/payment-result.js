@@ -85,11 +85,14 @@ export default function PaymentResult() {
                 <strong>Importo Autorizzato:</strong> {formatAmount(paymentDetails.orderStatus?.authorizedAmount)}
               </p>
               <p>
+                <strong>ID Transazione:</strong> {paymentDetails.operations?.[0]?.operationId || 'N/D'}
+              </p>
+              <p>
                 <strong>Data Transazione:</strong> {paymentDetails.orderStatus?.lastOperationTime || 'N/D'}
               </p>
               <p>
                 <strong>Circuito:</strong> {paymentDetails.operations?.[0]?.paymentCircuit || 'N/D'}
-              </p>
+              </p>              
               <p>
                 <strong>Strumento di pagamento:</strong> {paymentDetails.operations?.[0]?.paymentInstrumentInfo || 'N/D'}
               </p>
